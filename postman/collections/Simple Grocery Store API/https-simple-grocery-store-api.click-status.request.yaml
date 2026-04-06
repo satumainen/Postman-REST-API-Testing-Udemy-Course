@@ -1,0 +1,5 @@
+$kind: http-request
+name: https://simple-grocery-store-api.click/status
+url: https://simple-grocery-store-api.click/status
+method: GET
+order: 1775458481899
